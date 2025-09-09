@@ -41,7 +41,7 @@
             "items": [
                 {
                     "id": 1,
-                    "label": "Dhaka – BD",
+                    "label": "Dhaka – Bangladesh",
                     "link": {"href": "https://maps.app.goo.gl/VRb3xJ34pGYLXKMf9", "tooltipString": "Dhaka, Bangladesh"},
                     "faIcon": "pi pi-map-marker"
                 },
@@ -81,7 +81,7 @@
                     "faIconColors": {"bg": "", "fill": ""},
                     "locales": {
                         "en": {
-                            "text": "<p>I’m a {{PHP}} developer with [[over a decade]] of experience, specializing in backend development with some frontend work as well. I also have hands-on experience with C++, C#, Go, and Python in production environments.</p><p>This diverse background gives me the flexibility to adapt to a wide range of project needs, whether it's building scalable APIs, optimizing system performance, or contributing to full-stack solutions.</p><p>I look forward to collaborating [[with you!]]</p>"
+                            "text": "<p>A results-driven {{Software Engineer}} with over {{3+ years}} of experience specializing in [[full-stack development]] using [[Python (Django), Flutter, and React]]. Proven ability to design, develop, and deploy responsive {{web and mobile applications}} that improve performance and user experience. Skilled in [[project management, cross-functional team leadership, and secure API development]], with hands-on experience in delivering {{5+}} [[government-level projects]]. Adept at incorporating AI-based features into scalable systems. Recognized with [[multiple awards]] for excellence in {{programming}} and {{leadership}}. I have completed my {{BSc.}} in {{CSE}} from [[Tiangin Agricultural University, China]] with {{CGPA 3.78}} and {{Masters}} in {{CSE}} from [[Jahangirnagar University, Bangladesh]].</p>"
                         },
                         "es": {
                             "text": "<p>Soy un desarrollador de {{PHP}} con [[más de una década]] de experiencia, especializado en desarrollo backend y con algo de experiencia en frontend. También tengo experiencia práctica en entornos de producción con C++, C#, Go y Python.</p><p>Este variado historial me permite adaptarme a una amplia gama de necesidades de proyectos, ya sea construyendo APIs escalables, optimizando el rendimiento de sistemas o contribuyendo a soluciones full-stack.</p><p>¡Espero con interés colaborar [[contigo!]]</p>"
@@ -101,7 +101,7 @@
             "id": 3,
             "component": "ArticleTestimonials",
             "locales": {
-                "en": {"title": "Client {{testimonials}}"},
+                "en": {"title": "Research {{Publications}}"},
                 "es": {"title": "Testimonios de {{clientes}}"},
                 "fr": {"title": "Témoignages de {{clients}}"},
                 "ko": {"title": "{{고객}} 추천사"}
@@ -113,15 +113,15 @@
             "items": [
                 {
                     "id": 1,
-                    "label": "Anita Bath",
-                    "link": {"href": "https://linkedin.com", "tooltipString": "open_website"},
+                    "label": "IJRSI",
+                    "link": {"href": "https://rsisinternational.org/journals/ijrsi/", "tooltipString": "open_journal"},
                     "img": "images/pictures/testimonial-person-female-1.png",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "locales": {
                         "en": {
-                            "title": "CEO at [[SalesForce]]",
-                            "text": "Working with Mark was a truly [[transformative experience]]. His outstanding programming skills and collaborative spirit not only elevated the quality of our project but also brought a renewed sense of motivation and purpose to us."
+                            "title": "Open Access [[Journal]]",
+                            "text": "{{Paper Title:}} Stock Price [[Prediction]] and [[Investment]] Recommendations through {{Machine Learning}} Analysis"
                         },
                         "es": {
                             "title": "CEO en [[SalesForce]]",
@@ -139,15 +139,15 @@
                 },
                 {
                     "id": 2,
-                    "label": "Lou Natic",
-                    "link": {"href": "https://github.com", "tooltipString": "open_website"},
-                    "img": "images/pictures/testimonial-person-male-1.png",
+                    "label": "IJRSA",
+                    "link": {"href": "https://ijsra.net/", "tooltipString": "open_journal"},
+                    "img": "images/pictures/testimonial-person-female-2.png",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "locales": {
                         "en": {
-                            "title": "Lead Developer at [[GitHub]]",
-                            "text": "Having Mark on our team was an invaluable asset. His [[deep programming insights and mentorship]] not only elevated our projects but also empowered us to tackle every challenge with confidence and creativity."
+                            "title": "Open Access [[Journal]]",
+                            "text": "{{Paper Title:}} [[Scalable knowledge]] distillation for {{large language models}} on [[multi-GPU]] systems"
                         },
                         "es": {
                             "title": "Desarrollador Principal en [[GitHub]]",
@@ -165,15 +165,15 @@
                 },
                 {
                     "id": 3,
-                    "label": "Paige Turner",
-                    "link": {"href": "", "tooltipString": ""},
-                    "img": "images/pictures/testimonial-person-female-2.png",
+                    "label": "IJRSI",
+                    "link": {"href": "https://rsisinternational.org/journals/ijrsi/", "tooltipString": "open_journal"},
+                    "img": "images/pictures/testimonial-person-female-1.png",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "locales": {
                         "en": {
-                            "title": "Managing Director at [[Dingga]]",
-                            "text": "Collaborating with Mark was a true [[game changer]] for our entire development process. His [[deep technical expertise]], creative problem-solving, and proactive mindset were absolutely invaluable."
+                            "title": "Open Access [[Journal]]",
+                            "text": "{{Paper Title:}} Stock Price [[Prediction]] and [[Investment]] Recommendations through {{Machine Learning}} Analysis"
                         },
                         "es": {
                             "title": "Directora General en [[Dingga]]",
@@ -191,15 +191,15 @@
                 },
                 {
                     "id": 4,
-                    "label": "Chris P. Bacon",
-                    "link": {"href": "https://dribbble.com", "tooltipString": "open_website"},
-                    "img": "images/pictures/testimonial-person-male-2.png",
+                    "label": "IJRSA",
+                    "link": {"href": "https://ijsra.net/", "tooltipString": "open_journal"},
+                    "img": "images/pictures/testimonial-person-female-2.png",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "locales": {
                         "en": {
-                            "title": "Creative Director at [[Dribbble]]",
-                            "text": "Wary Hossain Rabby's [[attention to detail]] and his [[innovative thinking]] brought a fresh perspective to our whole design process! Simply amazing!"
+                             "title": "Open Access [[Journal]]",
+                             "text": "{{Paper Title:}} [[Scalable knowledge]] distillation for {{large language models}} on [[multi-GPU]] systems"
                         },
                         "es": {
                             "title": "Director Creativo en [[Dribbble]]",
