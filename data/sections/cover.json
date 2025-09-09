@@ -41,20 +41,20 @@
             "items": [
                 {
                     "id": 1,
-                    "label": "Cupertino – CA",
-                    "link": {"href": "", "tooltipString": ""},
+                    "label": "Dhaka – BD",
+                    "link": {"href": "https://maps.app.goo.gl/VRb3xJ34pGYLXKMf9", "tooltipString": "Dhaka, Bangladesh"},
                     "faIcon": "pi pi-map-marker"
                 },
                 {
                     "id": 2,
-                    "label": "mark.choi@dev.com",
-                    "link": {"href": "mailto:mark.choi@dev.com", "tooltipString": "email_me"},
+                    "label": "swewary@gmail.com",
+                    "link": {"href": "mailto:swewary@gmail.com", "tooltipString": "email_me"},
                     "faIcon": "fa-regular fa-envelope"
                 },
                 {
                     "id": 3,
-                    "label": "@ryanbalieiro",
-                    "link": {"href": "https://github.com/ryanbalieiro", "tooltipString": "see_on_github"},
+                    "label": "@swewary",
+                    "link": {"href": "https://github.com/swewary", "tooltipString": "see_on_github"},
                     "faIcon": "fa-brands fa-github"
                 }
             ]
